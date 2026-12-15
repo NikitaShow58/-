@@ -1,0 +1,11 @@
+recommender/
+  configs/default.yaml
+  data/sample_resumes.jsonl
+  data/sample_vacancies.jsonl
+  src/make_synthetic_data.py
+  src/baseline.py
+  src/two_stage.py
+  src/benchmark.py
+  src/utils.py
+  requirements.txt
+  README.md
