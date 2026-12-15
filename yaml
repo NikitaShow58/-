@@ -1,0 +1,11 @@
+seed: 42
+n_resumes: 20
+n_vacancies: 50000
+top_k: 20
+batch_size: 64
+device: cuda
+bi_encoder: sentence-transformers/all-MiniLM-L6-v2
+cross_encoder: cross-encoder/ms-marco-MiniLM-L-6-v2
+use_fp16: true
+use_faiss_gpu: true
+max_queries: 3
