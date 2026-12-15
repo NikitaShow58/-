@@ -1,0 +1,18 @@
+# Recommender benchmark
+
+## Установка
+
+pip install -r requirements.txt
+
+## Генерация данных
+
+python src/make_synthetic_data.py --resumes 20 --vacancies 50000 --seed 42
+
+## Запуск бенчмарка
+
+python src/benchmark.py --config configs/default.yaml --out results/benchmark.csv
+
+## Примечание
+
+Числа в отчёте являются иллюстративными до фактического запуска бенчмарка.
+После запуска замените таблицы реальными значениями из results/benchmark.csv.
